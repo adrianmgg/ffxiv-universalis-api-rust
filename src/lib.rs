@@ -1,1 +1,1 @@
-include!(concat!(env!("OUT_DIR"), "/codegen/universalis_v2.rs"));
+pub mod api_v2;
