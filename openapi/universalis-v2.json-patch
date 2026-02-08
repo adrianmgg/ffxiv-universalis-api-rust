@@ -1,0 +1,53 @@
+[
+ {"op":"add",
+	"_": "all endpoints need an operationId for progenitor to work",
+	"path":"/paths/~1api~1v2~1data-centers/get/operationId",
+	"value":"get_available_data_centers"}
+,{"op":"add",
+	"path":"/paths/~1api~1v2~1worlds/get/operationId",
+	"value":"get_available_worlds"}
+,{"op":"add",
+	"path":"/paths/~1api~1v2~1aggregated~1{worldDcRegion}~1{itemIds}/get/operationId",
+	"value":"get_current_item_price"}
+,{"op":"add",
+	"path":"/paths/~1api~1v2~1extra~1content~1{contentId}/get/operationId",
+	"value":"get_game_entities"}
+,{"op":"add",
+	"path":"/paths/~1api~1v2~1extra~1stats~1least-recently-updated/get/operationId",
+	"value":"get_least-recently_updated_items"}
+,{"op":"add",
+	"path":"/paths/~1api~1v2~1{worldDcRegion}~1{itemIds}/get/operationId",
+	"value":"get_market_board_current_data"}
+,{"op":"add",
+	"path":"/paths/~1api~1v2~1history~1{worldDcRegion}~1{itemIds}/get/operationId",
+	"value":"get_market_board_sale_history"}
+,{"op":"add",
+	"path":"/paths/~1api~1v2~1tax-rates/get/operationId",
+	"value":"get_market_tax_rates"}
+,{"op":"add",
+	"path":"/paths/~1api~1v2~1marketable/get/operationId",
+	"value":"get_marketable_items"}
+,{"op":"add",
+	"path":"/paths/~1api~1v2~1extra~1stats~1most-recently-updated/get/operationId",
+	"value":"get_most-recently_updated_items"}
+,{"op":"add",
+	"path":"/paths/~1api~1v2~1extra~1stats~1recently-updated/get/operationId",
+	"value":"get_recently_updated_items"}
+,{"op":"add",
+	"path":"/paths/~1api~1v2~1extra~1stats~1uploader-upload-counts/get/operationId",
+	"value":"get_upload_counts_by_upload_application"}
+,{"op":"add",
+	"path":"/paths/~1api~1v2~1extra~1stats~1world-upload-counts/get/operationId",
+	"value":"get_upload_counts_by_world"}
+,{"op":"add",
+	"path":"/paths/~1api~1v2~1extra~1stats~1upload-history/get/operationId",
+	"value":"get_uploads_per_day"}
+,{"op":"add",
+	"path":"/paths/~1api~1v2~1lists~1{listId}/get/operationId",
+	"value":"get_user_lists"}
+
+,{"op":"copy",
+	"_": "this one particular endpoint is missing a type for its 400 error response content",
+	"from":"/paths/~1api~1v2~1aggregated~1{worldDcRegion}~1{itemIds}/get/responses/400/content",
+	"path":"/paths/~1api~1v2~1{worldDcRegion}~1{itemIds}/get/responses/400/content" }
+]
